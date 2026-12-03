@@ -1,0 +1,46 @@
+[
+  {
+    "id": "terminus-01",
+    "title": "Terminus No. 1",
+    "creator": "Anonymous",
+    "year": 2024,
+    "themes": ["night", "travel", "prose"],
+    "summary": "First issue of the flagship zine: short fiction and photography from the last stops on the line.",
+    "format": "PDF, 48 pages",
+    "cover": "assets/img/placeholder.svg",
+    "mature": true
+  },
+  {
+    "id": "last-train-notes",
+    "title": "Last Train Notes",
+    "creator": "K. Lindqvist",
+    "year": 2023,
+    "themes": ["poetry", "night"],
+    "summary": "A pocket collection of poems written on night trains across Scandinavia.",
+    "format": "PDF, 24 pages",
+    "cover": "assets/img/placeholder.svg",
+    "mature": false
+  },
+  {
+    "id": "platform-figures",
+    "title": "Platform Figures",
+    "creator": "M. Okafor",
+    "year": 2025,
+    "themes": ["photography", "cities"],
+    "summary": "Documentary photography from stations at rush hour, shot on expired film.",
+    "format": "PDF, 36 pages",
+    "cover": "assets/img/placeholder.svg",
+    "mature": false
+  },
+  {
+    "id": "delayed",
+    "title": "Delayed",
+    "creator": "Collective: Slutstationer",
+    "year": 2025,
+    "themes": ["prose", "collaboration"],
+    "summary": "An anthology of co-written stories produced with the Slutstationer storytelling game.",
+    "format": "PDF, 60 pages",
+    "cover": "assets/img/placeholder.svg",
+    "mature": true
+  }
+]

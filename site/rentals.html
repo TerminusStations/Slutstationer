@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Rentals — Slutstationer</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Slutstationer</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="archive.html">Zine Archive</a>
+      <a href="rentals.html">Rentals</a>
+      <a href="legal/terms.html">Legal</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Rent photo sets &amp; videos</h1>
+      <p>Rentals are simple: pay once, receive a watermarked download, keep access for the rental window. Personal-use license, no redistribution.</p>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>1. Pick a work</h3>
+        <p>Every listing shows a watermarked preview, runtime or set size, and the rental window.</p>
+      </article>
+      <article class="card">
+        <h3>2. Pay &amp; download</h3>
+        <p>After payment you get a personal, expiring download link. Files carry an invisible per-buyer watermark.</p>
+      </article>
+      <article class="card">
+        <h3>3. Watch &amp; return</h3>
+        <p>Your link works until the rental ends. Licenses are personal-use only — see the <a href="legal/rental-license.html">rental license</a>.</p>
+      </article>
+    </section>
+
+    <section class="filters">
+      <input id="rental-search" type="search" placeholder="Search title, creator, tag…" aria-label="Search rentals">
+      <select id="rental-type" aria-label="Filter by type">
+        <option value="">All types</option>
+        <option value="video">Video</option>
+        <option value="photoset">Photo set</option>
+      </select>
+    </section>
+
+    <section id="rental-grid" class="grid" aria-live="polite"></section>
+    <p id="rental-empty" class="empty" hidden>Nothing matches that search yet — new works are added regularly.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Slutstationer — zine archive &amp; media rentals. Content is age-restricted. 18+ only.</p>
+    <nav>
+      <a href="legal/terms.html">Terms</a>
+      <a href="legal/acceptable-use.html">Content policy</a>
+      <a href="legal/rental-license.html">Rental license</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
