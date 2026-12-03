@@ -161,6 +161,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 3rem; }
   z-index: 100;
   padding: 1rem;
 }
+.age-gate[hidden] { display: none; }
 .age-gate__box {
   max-width: 26rem;
   background: var(--bg-elev);
