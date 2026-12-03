@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Slutstationer — Zine Archive &amp; Media Rentals</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="age-gate" class="age-gate" hidden>
+    <div class="age-gate__box">
+      <h1 class="logo">Slutstationer</h1>
+      <p>This site contains adult-oriented artistic and media content. You must be of legal age in your jurisdiction to continue.</p>
+      <div class="age-gate__actions">
+        <button id="age-yes" class="btn btn--primary">I am 18 or older — Enter</button>
+        <a class="btn btn--ghost" href="https://www.google.com">Leave</a>
+      </div>
+      <p class="age-gate__note">Your answer is stored only in this browser (localStorage).</p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Slutstationer</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="archive.html">Zine Archive</a>
+      <a href="rentals.html">Rentals</a>
+      <a href="legal/terms.html">Legal</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Every line ends somewhere. Some stories end here.</h2>
+      <p>An archive of independent zines and a rental catalog for original photo and video works. Watermarked previews, time-limited licensed downloads, creator-first.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="archive.html">Browse the archive</a>
+        <a class="btn btn--ghost" href="rentals.html">How rentals work</a>
+      </div>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>The Zine Archive</h3>
+        <p>A growing public archive of print and digital zines — scanned, cataloged, and credited to their makers.</p>
+      </article>
+      <article class="card">
+        <h3>Media Rentals</h3>
+        <p>Rent original photo sets and videos. You receive a watermarked, time-limited download under a personal-use license.</p>
+      </article>
+      <article class="card">
+        <h3>For Creators</h3>
+        <p>Submit a zine to the archive or list your work for rental. Revenue split and rights stay in your hands.</p>
+      </article>
+    </section>
+
+    <section class="latest">
+      <h3>Latest from the archive</h3>
+      <div id="latest-zines" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Slutstationer — zine archive &amp; media rentals. Content is age-restricted. 18+ only.</p>
+    <nav>
+      <a href="legal/terms.html">Terms</a>
+      <a href="legal/acceptable-use.html">Content policy</a>
+      <a href="legal/rental-license.html">Rental license</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

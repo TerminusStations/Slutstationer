@@ -1,0 +1,38 @@
+[
+  {
+    "id": "night-line-01",
+    "title": "Night Line — Set 01",
+    "creator": "Studio Väg",
+    "type": "photoset",
+    "size": "24 photos",
+    "rentalDays": 7,
+    "priceEur": 6,
+    "tags": ["b&w", "editorial"],
+    "preview": "assets/img/placeholder.svg",
+    "mature": true
+  },
+  {
+    "id": "short-terminus",
+    "title": "Terminus (short film)",
+    "creator": "Studio Väg",
+    "type": "video",
+    "size": "18 min, 1080p",
+    "rentalDays": 3,
+    "priceEur": 8,
+    "tags": ["short film", "narrative"],
+    "preview": "assets/img/placeholder.svg",
+    "mature": true
+  },
+  {
+    "id": "backlight-series",
+    "title": "Backlight — Series A",
+    "creator": "A. Berg",
+    "type": "photoset",
+    "size": "16 photos",
+    "rentalDays": 14,
+    "priceEur": 5,
+    "tags": ["color", "studio"],
+    "preview": "assets/img/placeholder.svg",
+    "mature": true
+  }
+]

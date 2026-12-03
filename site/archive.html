@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Zine Archive — Slutstationer</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Slutstationer</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="archive.html">Zine Archive</a>
+      <a href="rentals.html">Rentals</a>
+      <a href="legal/terms.html">Legal</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>The Zine Archive</h1>
+      <p>A public, credited archive of independent zines. Filter by theme, year, or creator. Submission pipeline coming soon.</p>
+    </section>
+
+    <section class="filters">
+      <input id="archive-search" type="search" placeholder="Search title, creator, theme…" aria-label="Search zines">
+      <select id="archive-year" aria-label="Filter by year">
+        <option value="">All years</option>
+      </select>
+    </section>
+
+    <section id="zine-grid" class="grid" aria-live="polite"></section>
+    <p id="archive-empty" class="empty" hidden>No zines match that search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Slutstationer — zine archive &amp; media rentals. Content is age-restricted. 18+ only.</p>
+    <nav>
+      <a href="legal/terms.html">Terms</a>
+      <a href="legal/acceptable-use.html">Content policy</a>
+      <a href="legal/rental-license.html">Rental license</a>
+    </nav>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
