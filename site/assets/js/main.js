@@ -66,13 +66,30 @@ function renderRentals(list) {
   if (empty) empty.hidden = list.length > 0;
 }
 
+function storageGet(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function storageSet(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {}
+}
+
 function setupAgeGate() {
   const gate = document.getElementById("age-gate");
   if (!gate) return;
-  if (localStorage.getItem(AGE_KEY) === "1") return;
+  if (storageGet(AGE_KEY) === "1") {
+    gate.hidden = true;
+    return;
+  }
   gate.hidden = false;
   document.getElementById("age-yes").addEventListener("click", () => {
-    localStorage.setItem(AGE_KEY, "1");
+    storageSet(AGE_KEY, "1");
     gate.hidden = true;
   });
 }
